@@ -9,7 +9,6 @@ Install apt dependencies:
 
     $ sudo apt-get install -y liblua5.1-dev clang valgrind libeigen3-dev
 
-
 Next, clone dependent repositories:
 
      git clone https://github.com/ut-amrl/amrl_maps.git
